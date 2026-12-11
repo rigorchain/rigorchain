@@ -53,6 +53,8 @@ Public entry points:
 | How later decisions stay consistent with those principles | [Philosophy Internal Consistency](philosophy/RIGOR_PHILOSOPHY_INTERNAL_CONSISTENCY.md) |
 | Frozen properties | [Consensus Invariants](protocol/RIGOR_CONSENSUS_INVARIANTS.md) |
 | Security maintenance boundary | [Security Patch Boundary](security/RIGOR_SECURITY_PATCH_BOUNDARY.md) |
+| Cryptographic continuity policy | [Cryptographic Continuity Policy](security/RIGOR_CRYPTOGRAPHIC_CONTINUITY_POLICY.md) |
+| Cryptographic migration research | [Cryptographic Migration Research](security/RIGOR_CRYPTOGRAPHIC_MIGRATION_RESEARCH.md) |
 
 Security fixes may improve the implementation.
 

@@ -90,6 +90,8 @@ Protocol:
 Security:
 
 - [Security Patch Boundary](docs/security/RIGOR_SECURITY_PATCH_BOUNDARY.md)
+- [Cryptographic Continuity Policy](docs/security/RIGOR_CRYPTOGRAPHIC_CONTINUITY_POLICY.md)
+- [Cryptographic Migration Research](docs/security/RIGOR_CRYPTOGRAPHIC_MIGRATION_RESEARCH.md)
 
 After mainnet activation, consensus invariants fix the protocol
 boundary: monetary issuance, asset separation, script templates,

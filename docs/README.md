@@ -53,6 +53,8 @@ There is no `archive/` tree in this repository.
 | [`user/Wallet.md`](./user/Wallet.md) | Wallet workflows |
 | [`user/Mining.md`](./user/Mining.md) | SOLO mining |
 | [`formal/VerificationStatus.md`](./formal/VerificationStatus.md) | Formal flags |
+| [`security/RIGOR_CRYPTOGRAPHIC_CONTINUITY_POLICY.md`](./security/RIGOR_CRYPTOGRAPHIC_CONTINUITY_POLICY.md) | Long-term cryptographic continuity policy (research objective; no consensus change) |
+| [`security/RIGOR_CRYPTOGRAPHIC_MIGRATION_RESEARCH.md`](./security/RIGOR_CRYPTOGRAPHIC_MIGRATION_RESEARCH.md) | Historical blockchain migration research and comparative architecture analysis |
 | [`whitepaper/RIGOR_PROTOCOL_IDENTITY.md`](./whitepaper/RIGOR_PROTOCOL_IDENTITY.md) | Short identity companion |
 
 ## Governance
