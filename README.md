@@ -183,6 +183,9 @@ Consensus rules:
 Formal verification boundary:
 [`docs/whitepaper/RIGOR_FORMAL_VERIFICATION_DESIGN.md`](docs/whitepaper/RIGOR_FORMAL_VERIFICATION_DESIGN.md)
 
+Foundational principles:
+[`RIGOR Foundational Principles`](docs/philosophy/RIGOR_FOUNDATIONAL_PRINCIPLES.md) — the public commitment to refinement, hash-native research, and protocol stability. These are directions, not completed deployments.
+
 Long-term research vision:
 [`RIGOR Long-Term Research Vision`](docs/research/RIGOR_LONG_TERM_RESEARCH_VISION.md) — outlines long-term research directions, including formal verification, verifiable consensus execution, and cryptographic research.
 
