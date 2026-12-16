@@ -183,6 +183,9 @@ Consensus rules:
 Formal verification boundary:
 [`docs/whitepaper/RIGOR_FORMAL_VERIFICATION_DESIGN.md`](docs/whitepaper/RIGOR_FORMAL_VERIFICATION_DESIGN.md)
 
+Long-term research vision:
+[`RIGOR Long-Term Research Vision`](docs/research/RIGOR_LONG_TERM_RESEARCH_VISION.md) — outlines long-term research directions, including formal verification, verifiable consensus execution, and cryptographic research.
+
 Implementation:
 [`core/`](core/)
 

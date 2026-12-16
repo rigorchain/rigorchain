@@ -54,6 +54,7 @@ There is no `archive/` tree in this repository.
 | [`user/Mining.md`](./user/Mining.md) | SOLO mining |
 | [`formal/VerificationStatus.md`](./formal/VerificationStatus.md) | Formal flags |
 | [`security/RIGOR_CRYPTOGRAPHIC_CONTINUITY_POLICY.md`](./security/RIGOR_CRYPTOGRAPHIC_CONTINUITY_POLICY.md) | Long-term cryptographic continuity policy (research objective; no consensus change) |
+| [`research/RIGOR_LONG_TERM_RESEARCH_VISION.md`](./research/RIGOR_LONG_TERM_RESEARCH_VISION.md) | RIGOR Long-Term Research Vision. Outlines long-term research directions, including formal verification, verifiable consensus execution, and cryptographic research |
 | [`security/RIGOR_CRYPTOGRAPHIC_MIGRATION_RESEARCH.md`](./security/RIGOR_CRYPTOGRAPHIC_MIGRATION_RESEARCH.md) | Historical blockchain migration research and comparative architecture analysis |
 | [`whitepaper/RIGOR_PROTOCOL_IDENTITY.md`](./whitepaper/RIGOR_PROTOCOL_IDENTITY.md) | Short identity companion |
 
