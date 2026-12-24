@@ -19,6 +19,8 @@ This document records a long-term research direction. It does not constitute a c
 
 RIGOR maintains a frozen monetary protocol. The objectives below describe questions the project intends to study. They are not descriptions of completed protocol properties, and they do not change the rules a full node enforces.
 
+The protocol's fundamental principles must remain stable and verifiable. Cryptographic mechanisms remain subject to evidence-based research and to carefully defined protocol boundaries. This vision studies that distinction. It does not claim that the distinction has already been realized as a completed architecture.
+
 ---
 
 ## 1. How to read a research statement
@@ -59,7 +61,7 @@ Deterministic, here, means that conforming executions of the same consensus inpu
 
 **Research independence.** This investigation does not select a programming language, a compiler, a runtime, a formal-verification framework, or a production execution architecture. Those choices require security evidence, formal analysis, implementation validation, and independent review. None of that review is performed by this document.
 
-This section does not describe an internal implementation plan. It does not authorize a rewrite of the production node.
+This section does not describe an internal implementation plan. It does not authorize a rewrite of the production node. It does not claim that RIGOR has already implemented a language-independent complete consensus kernel.
 
 ---
 
@@ -83,7 +85,64 @@ This direction sits inside the [Cryptographic Continuity Policy](../security/RIG
 
 ---
 
-## 5. Protocol stability
+## 5. A Constitutional Foundation for Cryptographic Evolution
+
+**Research objective.** RIGOR studies why long-term cryptographic work must keep stable protocol principles separate from cryptographic mechanisms that may later be reassessed.
+
+Cryptographic assumptions can change over a long horizon. A monetary UTXO protocol still depends on deterministic rules, independently checkable authorization, and public state-transition conditions. If those two facts are collapsed into one claim, a later algorithm discussion can be mistaken for permission to rewrite the protocol, or a frozen algorithm can be mistaken for a fundamental principle.
+
+The [Foundational Principles](../philosophy/RIGOR_FOUNDATIONAL_PRINCIPLES.md) state the corresponding public constraint: cryptographic mechanisms may evolve, and fundamental protocol principles must remain verifiable. This section records the research questions that follow from that constraint. In this document, "constitutional foundation" is a technical architecture term. It does not create a legal constitution, a legislature, a court, or a governance system.
+
+This section is research. It is not a completed architecture, not a selected cryptographic scheme, and not production authorization.
+
+### 5.1 Cryptographic substrate independence
+
+Research under this heading asks how abstract authorization semantics can be separated from a concrete cryptographic algorithm.
+
+The long-term aim is not to make the protocol depend on one permanently unchangeable signature algorithm. The aim is to study a clear authorization-semantics boundary, so that a concrete cryptographic mechanism can be examined without confusing that mechanism with a fundamental protocol principle.
+
+This is an architecture research direction. It does not mean that existing code has already fully decoupled cryptographic mechanisms from the protocol. Current production authorization remains the frozen rule set a full node already enforces.
+
+### 5.2 Cryptographic transition without discretion
+
+Research under this heading asks whether a deterministic cryptographic transition mechanism is possible without relying on the subjective judgment of an administrator, a committee, or a governance body.
+
+The research must face a basic limit. If a legacy authorization mechanism has already failed, and a genuine holder cannot be distinguished from a forger, the protocol may be unable to prove, from its own rules alone, who the genuine holder is.
+
+That limit must not be covered by a hidden administrative power or by subjective discretion. This research does not promise that every legacy asset can be recovered under an arbitrary cryptographic crisis. It does not establish an automatic upgrade path, an asset-recovery mechanism, a freeze, or a reassignment rule.
+
+The [Cryptographic Continuity Policy](../security/RIGOR_CRYPTOGRAPHIC_CONTINUITY_POLICY.md) already records the same honesty commitments: RIGOR does not promise universal recovery, does not treat inactivity as abandonment, and does not treat a potentially forged legacy signature as proof of legitimate ownership.
+
+### 5.3 Proof-preserving protocol evolution
+
+Research under this heading asks how already established protocol invariants and formal results can be preserved if a future cryptographic mechanism changes.
+
+The questions include:
+
+- correctness of UTXO state transitions;
+- asset conservation and monetary rules;
+- transaction validity;
+- the authorization-verification boundary;
+- deterministic execution;
+- the refinement relation between an abstract protocol specification and a concrete implementation;
+- conformance of multiple implementation languages to a common mathematical specification;
+- the eventual verification path from a mathematical specification to the binary that actually runs.
+
+A change of cryptographic mechanism should not automatically redefine the protocol's monetary rules or its state-transition model. That statement is a research constraint. It is not a claim that every future cryptographic change can retain existing proofs at no cost. A later mechanism may require new specifications, new proofs, and a restated trust boundary.
+
+Current formal verification has not reached end-to-end global refinement closure. This section does not change that status.
+
+### 5.4 Stable principles, evolving mechanisms
+
+RIGOR should not treat one cryptographic algorithm as a permanently unchangeable fundamental protocol principle.
+
+RIGOR also should not treat cryptographic agility as a convenience mechanism for replacing algorithms at will.
+
+Any future technical change remains constrained by protocol rules, determinism, authorization boundaries, and formal evidence. Research of a mechanism is not selection. Selection, if it is ever made in public, is not production migration. Production migration is not authorized by this vision.
+
+---
+
+## 6. Protocol stability
 
 Research does not modify the frozen protocol.
 
@@ -99,7 +158,7 @@ Stages of study that do not change which transactions are valid remain research.
 
 ---
 
-## 6. Conditions for a future technical decision
+## 7. Conditions for a future technical decision
 
 RIGOR does not commit in advance to any of the following:
 
@@ -115,12 +174,13 @@ The same standard applies to a proposal that would change consensus. Evidence th
 
 ---
 
-## 7. Relationship to published documents
+## 8. Relationship to published documents
 
 This vision does not override the documents below.
 
 | Document | What remains authoritative |
 |---|---|
+| [RIGOR Foundational Principles](../philosophy/RIGOR_FOUNDATIONAL_PRINCIPLES.md) | Stable protocol principles, the five foundational commitments, and the boundary between those principles and evolving cryptographic mechanisms. |
 | [RIGOR Principles](../philosophy/RIGOR_PRINCIPLES.md) | Protocol permanence. A signature-rule change is a different protocol. |
 | [Protocol Boundary](../philosophy/RIGOR_PROTOCOL_BOUNDARY.md) | The separation of protocol rules from implementation maintenance. |
 | [Security Patch Boundary](../security/RIGOR_SECURITY_PATCH_BOUNDARY.md) | Which external fixes can be considered without changing the protocol. |
@@ -131,7 +191,7 @@ This vision does not override the documents below.
 
 ---
 
-## 8. Status of this document
+## 9. Status of this document
 
 The flags at the top apply to this file.
 
